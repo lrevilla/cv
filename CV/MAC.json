@@ -411,6 +411,12 @@
       },
       {
         "skill": {
+          "name": "Gemini AI",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
           "name": "Git",
           "type": "technology"
         }
@@ -477,7 +483,7 @@
       },
       {
         "skill": {
-          "name": "Microsoft Dynamics 365",
+          "name": "Mistral",
           "type": "technology"
         }
       },
@@ -501,6 +507,12 @@
       },
       {
         "skill": {
+          "name": "Ollama",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
           "name": "Playwright",
           "type": "technology"
         }
@@ -514,6 +526,12 @@
       {
         "skill": {
           "name": "Python",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Qdrant",
           "type": "technology"
         }
       },
@@ -556,6 +574,12 @@
       {
         "skill": {
           "name": "Zendesk",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "n8n",
           "type": "technology"
         }
       }
@@ -608,6 +632,10 @@
     },
     "preferences": {
       "preferredCompetences": [
+        {
+          "name": "Claude Code",
+          "type": "technology"
+        },
         {
           "name": "JavaScript",
           "type": "technology"
