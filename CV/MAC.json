@@ -613,6 +613,10 @@
           "type": "technology"
         },
         {
+          "name": "MCP",
+          "type": "technology"
+        },
+        {
           "name": "NodeJS",
           "type": "technology"
         },
