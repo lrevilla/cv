@@ -410,12 +410,6 @@
       },
       {
         "skill": {
-          "name": "Flask",
-          "type": "technology"
-        }
-      },
-      {
-        "skill": {
           "name": "Gemini AI",
           "type": "technology"
         }
@@ -494,12 +488,6 @@
       },
       {
         "skill": {
-          "name": "Nest",
-          "type": "technology"
-        }
-      },
-      {
-        "skill": {
           "name": "NextJS",
           "type": "technology"
         }
@@ -531,18 +519,6 @@
       {
         "skill": {
           "name": "Python",
-          "type": "technology"
-        }
-      },
-      {
-        "skill": {
-          "name": "Qdrant",
-          "type": "technology"
-        }
-      },
-      {
-        "skill": {
-          "name": "RabbitMQ",
           "type": "technology"
         }
       },
@@ -584,7 +560,7 @@
       },
       {
         "skill": {
-          "name": "n8n",
+          "name": "nestJS",
           "type": "technology"
         }
       }
