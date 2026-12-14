@@ -313,26 +313,6 @@
             "finishDate": "2017-06-01"
           }
         ]
-      },
-      {
-        "details": {
-          "name": "Slime Mountain",
-          "URL": "http://www.namekianteam.es/"
-        },
-        "type": "sideProject",
-        "roles": [
-          {
-            "name": "Developer",
-            "startDate": "2015-03-01",
-            "competences": [
-              {
-                "name": "Unity3D",
-                "type": "technology"
-              }
-            ],
-            "finishDate": "2016-04-01"
-          }
-        ]
       }
     ]
   },
@@ -663,9 +643,6 @@
       },
       {
         "name": "Importación de datos con IA en un SaaS propio"
-      },
-      {
-        "name": "Slime Mountain"
       }
     ]
   }
