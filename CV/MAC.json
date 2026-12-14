@@ -613,6 +613,12 @@
           "name": "Aprendizaje Continuo",
           "type": "practice"
         }
+      },
+      {
+        "skill": {
+          "name": "Tolerancia a la incertidumbre",
+          "type": "practice"
+        }
       }
     ]
   },
