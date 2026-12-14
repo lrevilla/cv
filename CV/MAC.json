@@ -331,6 +331,12 @@
       },
       {
         "skill": {
+          "name": "Claude Code",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
           "name": "Docker",
           "type": "technology"
         }
@@ -409,7 +415,19 @@
       },
       {
         "skill": {
+          "name": "MCP",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
           "name": "Nest",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "NextJS",
           "type": "technology"
         }
       },
@@ -576,15 +594,15 @@
   "manfredSpecificData": {
     "mainStackTechs": [
       {
-        "name": "AWS",
+        "name": "Claude Code",
+        "type": "technology"
+      },
+      {
+        "name": "MCP",
         "type": "technology"
       },
       {
         "name": "NodeJS",
-        "type": "technology"
-      },
-      {
-        "name": "PostgreSQL",
         "type": "technology"
       },
       {
