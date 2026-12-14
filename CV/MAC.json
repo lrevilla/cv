@@ -216,23 +216,6 @@
             ]
           }
         ]
-      },
-      {
-        "organization": {
-          "name": "Namekian Team"
-        },
-        "roles": [
-          {
-            "name": "Graphic Designer",
-            "startDate": "2015-03-01",
-            "finishDate": "2015-03-31",
-            "challenges": [
-              {
-                "description": "Spanish startup focused on indie games."
-              }
-            ]
-          }
-        ]
       }
     ],
     "projects": [
