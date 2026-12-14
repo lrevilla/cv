@@ -40,6 +40,40 @@
         },
         "roles": [
           {
+            "name": "Engineering Manager",
+            "startDate": "2025-03-01",
+            "challenges": [
+              {
+                "description": "Gestiono el equipo y sigo construyendo:\n\n- **Despliegues a producción con agente.** Diseñé un flujo que los coordina de principio a fin: detecta choques con otros despliegues, ordena la publicación de paquetes compartidos, reúne las aprobaciones, abre el ticket a Infraestructura, verifica el despliegue y propone el rollback. Hay aprobación humana en cada punto sensible.\n- **Plataforma interna de agentes** (18 servidores MCP y más de 460 herramientas). Contribuyo con servidores MCP para soporte, mensajería y gestión de tareas, con producción en solo lectura por defecto.\n- **Integración con Zendesk de principio a fin**: backend, área privada del cliente y app para los agentes de soporte.\n- **Autor principal de la aplicación de reservas** (disponibilidad, bloqueo distribuido de huecos, auditoría) y de la integración de liquidaciones con Dynamics 365 Business Central."
+              }
+            ],
+            "competences": [
+              {
+                "name": "Claude Code",
+                "type": "technology"
+              },
+              {
+                "name": "MCP",
+                "type": "technology"
+              },
+              {
+                "name": "NodeJS",
+                "type": "technology"
+              },
+              {
+                "name": "TypeScript",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "organization": {
+          "name": "Clikalia"
+        },
+        "roles": [
+          {
             "name": "Backend Engineer",
             "startDate": "2025-02-01",
             "finishDate": "2025-03-01",
