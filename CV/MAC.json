@@ -692,7 +692,7 @@
         "type": "technology"
       }
     ],
-    "desiredJobDescription": "FullStack Developer / Backend Developer / DevOps engineer / Tech Lead",
+    "desiredJobDescription": "Busco un puesto donde **construya sistemas con IA que funcionen en producción**: agentes, servidores MCP y pipelines con LLM sobre sistemas reales, con criterio de producto y salvaguardas.\n\nLo que valoro:\n\n- **Ownership real:** detectar el problema, decidir, construirlo y operarlo, sin capas de tickets de por medio.\n- **Equipos pequeños y senior,** con autonomía y poca burocracia, donde se decida con datos y no con hype.\n- **Hands-on:** después de años liderando equipos quiero volver a construir la mayor parte del tiempo. Me encaja bien un rol de Tech Lead o de ingeniero senior con influencia en la arquitectura y el producto.\n- **Remoto** y con horario flexible, centrado en resultados.\n\nMe motivan especialmente los productos B2B que automatizan operaciones de empresa (ERP, CRM, soporte, infraestructura) y los equipos que trabajan con agentes como parte de su día a día.",
     "goodPractices": "- Primero la spec y las decisiones, luego el código, también cuando lo escribe un agente.\n- Salvaguardas por defecto en los sistemas con IA: aprobación humana en las acciones sensibles, datos enmascarados y producción en solo lectura.\n- Medir lo que importa: coste y calidad de los sistemas con IA, y convertir los fallos reales en reglas y casos de prueba.",
     "projects": [
       {
