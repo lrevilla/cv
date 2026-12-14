@@ -233,23 +233,6 @@
             ]
           }
         ]
-      },
-      {
-        "organization": {
-          "name": "Freelance Software Developer"
-        },
-        "roles": [
-          {
-            "name": "Software Developer",
-            "startDate": "2015-03-01",
-            "finishDate": "2020-11-30",
-            "challenges": [
-              {
-                "description": "Skills: Git"
-              }
-            ]
-          }
-        ]
       }
     ],
     "projects": [
