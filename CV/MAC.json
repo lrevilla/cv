@@ -125,7 +125,7 @@
             "finishDate": "2023-05-31",
             "challenges": [
               {
-                "description": "Skills: Node.js · Git · JSON · Docker · Continuous Delivery · SQL · Kubernetes · Nest · Agile Methodologies · DevOps · Google cloud · JavaScript · firebase · TypeScript · PostgreSQL · PL/SQL · Bash · Express.js"
+                "description": "FlipEat es una app para reservar mesa en restaurantes con disponibilidad en tiempo real, presente en varias ciudades de España.\n\n- **CTO de una startup pequeña:** responsable de toda la tecnología, desde la arquitectura y el desarrollo hasta la infraestructura y los despliegues.\n- Backend en Node.js, NestJS y TypeScript con PostgreSQL, sobre Google Cloud, Firebase y Kubernetes, con entrega continua."
               }
             ]
           }
