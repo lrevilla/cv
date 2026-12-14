@@ -159,7 +159,7 @@
             "finishDate": "2021-08-31",
             "challenges": [
               {
-                "description": "Skills: Node.js · Git · JSON · Docker · Continuous Delivery · SQL · Kubernetes · Nest · RabbitMQ · Microsoft Azure · Agile Methodologies · DevOps · JavaScript · TypeScript · PostgreSQL · PL/SQL · Bash · PgSQL · Express.js · Angular"
+                "description": "Payvision era una plataforma internacional de pagos, participada por ING.\n\n- Desarrollo de servicios backend de la plataforma de pagos con Node.js, NestJS y TypeScript, mensajería con RabbitMQ y PostgreSQL, sobre Azure y Kubernetes.\n- Algo de frontend con Angular."
               }
             ]
           }
