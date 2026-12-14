@@ -369,12 +369,6 @@
       },
       {
         "skill": {
-          "name": "Angular2+",
-          "type": "technology"
-        }
-      },
-      {
-        "skill": {
           "name": "Azure",
           "type": "technology"
         }
@@ -418,6 +412,12 @@
       {
         "skill": {
           "name": "Git",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "GitHub Actions",
           "type": "technology"
         }
       },
@@ -477,6 +477,12 @@
       },
       {
         "skill": {
+          "name": "Microsoft Dynamics 365",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
           "name": "Nest",
           "type": "technology"
         }
@@ -495,7 +501,7 @@
       },
       {
         "skill": {
-          "name": "PL/SQL",
+          "name": "Playwright",
           "type": "technology"
         }
       },
@@ -537,12 +543,6 @@
       },
       {
         "skill": {
-          "name": "TensorFlow",
-          "type": "technology"
-        }
-      },
-      {
-        "skill": {
           "name": "TypeScript",
           "type": "technology"
         }
@@ -550,6 +550,12 @@
       {
         "skill": {
           "name": "Vue",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Zendesk",
           "type": "technology"
         }
       }
