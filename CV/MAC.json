@@ -232,6 +232,33 @@
     "projects": [
       {
         "details": {
+          "name": "Entorno de trabajo propio sobre Claude Code",
+          "description": "Extensiones para Claude Code y un hub web sobre el Claude Agent SDK que reúnen en un solo sitio mensajería, tareas, PRs, agenda y notas, y permiten trabajar con todo ello desde una conversación con el agente.\n\n- **Arquitectura de plataforma:** los módulos de datos están separados de la interfaz, con estado compartido entre sesiones, escrituras atómicas y bloqueos.\n- **Protección de datos:** la sincronización con servicios externos nunca borra si la respuesta llega vacía o incompleta.\n- **Context engineering:** perfiles de servidores MCP según la carpeta o la cuenta, y siguientes pasos propuestos con una bifurcación barata de la conversación.\n- **Aprobación obligatoria** para todo lo que sale fuera (mensajes, comentarios, cambios en tareas)."
+        },
+        "type": "sideProject",
+        "roles": [
+          {
+            "name": "Developer",
+            "startDate": "2026-11-01",
+            "competences": [
+              {
+                "name": "Claude Code",
+                "type": "technology"
+              },
+              {
+                "name": "MCP",
+                "type": "technology"
+              },
+              {
+                "name": "TypeScript",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "details": {
           "name": "Importación de datos con IA en un SaaS propio",
           "description": "Pipeline con LLM en producción que importa el calendario de un negocio y lo convierte en clientes, citas y proyectos.\n\n- **Privacidad primero:** enmascara contactos, datos de salud y documentos de identidad antes de llamar al modelo, alojado en la UE.\n- **Reglas + modelo:** las reglas resuelven lo evidente y el modelo clasifica el resto con salida JSON estricta. Si el proveedor falla, el sistema sigue funcionando solo con reglas.\n- **Aprende de las correcciones:** usa las correcciones de cada negocio como ejemplos y aprende durante la propia revisión para no repetir preguntas.\n- **Medido:** calidad a partir de las correcciones del usuario y coste de IA por importación, sin guardar texto ni datos personales.\n- **Revisión guiada:** de unos 450 clics estimados a unas 150 interacciones."
         },
@@ -648,6 +675,9 @@
     "projects": [
       {
         "name": "Apperian EASE"
+      },
+      {
+        "name": "Entorno de trabajo propio sobre Claude Code"
       },
       {
         "name": "Importación de datos con IA en un SaaS propio"
