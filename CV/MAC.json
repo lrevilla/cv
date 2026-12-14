@@ -78,7 +78,7 @@
             "finishDate": "2024-08-01",
             "challenges": [
               {
-                "description": "\n- **Backend**: Designed, developed, and optimized robust and scalable backend systems, integrating intelligent document processing APIs to automate business workflows.  \n- **Frontend**: Contributed to the development of user interfaces, ensuring seamless and efficient user experiences using modern web technologies.  \n- **Integrations**: Implemented solutions to integrate platforms with ERP systems and cloud storage services, adhering to agile methodologies and clean architecture principles.  \n- **Cross-functional Collaboration**: Worked closely with multidisciplinary teams to enhance data digitization and validation processes powered by artificial intelligence."
+                "description": "Invofox (Y Combinator S22) ofrece una API de procesamiento inteligente de documentos con IA para automatizar la extracción y validación de datos de documentos como facturas.\n\n- **Backend:** diseño y desarrollo de sistemas escalables que integran la API de procesamiento de documentos para automatizar flujos de negocio.\n- **Integraciones** con ERPs y servicios de almacenamiento en la nube.\n- **Frontend:** interfaces de usuario con tecnologías web modernas.\n- Trabajo con equipos multidisciplinares para mejorar la digitalización y validación de datos con IA."
               }
             ],
             "competences": [
