@@ -597,7 +597,7 @@
       }
     ],
     "desiredJobDescription": "FullStack Developer / Backend Developer / DevOps engineer / Tech Lead",
-    "goodPractices": "- Utilized agile methodologies, specifically Scrum, to manage projects and deliver value iteratively.\n\n- Focused on code quality and test automation to ensure high standards in delivered software.\n\n- Implemented DevOps tools and processes to automate and enhance the software development and deployment lifecycle.\n",
+    "goodPractices": "- Primero la spec y las decisiones, luego el código, también cuando lo escribe un agente.\n- Salvaguardas por defecto en los sistemas con IA: aprobación humana en las acciones sensibles, datos enmascarados y producción en solo lectura.\n- Medir lo que importa: coste y calidad de los sistemas con IA, y convertir los fallos reales en reglas y casos de prueba.",
     "projects": [
       {
         "name": "Apperian EASE"
