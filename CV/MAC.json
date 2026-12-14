@@ -142,7 +142,7 @@
             "finishDate": "2022-06-30",
             "challenges": [
               {
-                "description": "Skills: Node.js · Git · JSON · Docker · Continuous Delivery · SQL · Kubernetes · Nest · Agile Methodologies · DevOps · Amazon Web Services · JavaScript · TypeScript · PostgreSQL · PL/SQL · Bash · PgSQL · Express.js"
+                "description": "Peoople es una app de recomendaciones de productos y experiencias de personas de confianza (amigos e influencers), apoyada por Wayra (Telefónica).\n\n- **Lideré el equipo de ingeniería:** prioridades técnicas, arquitectura y procesos de desarrollo y despliegue.\n- Backend en Node.js, NestJS y TypeScript con PostgreSQL sobre AWS, con Docker, Kubernetes, entrega continua y metodologías ágiles."
               }
             ]
           }
