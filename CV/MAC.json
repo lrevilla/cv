@@ -193,7 +193,7 @@
             "finishDate": "2017-06-30",
             "challenges": [
               {
-                "description": "As a Full Stack Engineer, I am mainly dedicated to the development of complete frontend, backend, and database systems that provide a good user experience on the frontend and an intuitive and resilient functionality on the backend.\n\n90% of these systems are built using the MEAN stack, with Node.js + Express for the backend, Angular for the frontend, and MongoDB as the database, the remaining 10% were built using Python's Flask, PHP, and Vanilla JavaScript with a system of Handlebars templates"
+                "description": "Mis primeros años en Solid GEAR, desarrollando aplicaciones completas (frontend, backend y base de datos) para clientes.\n\n- La mayoría con el stack MEAN: Node.js y Express en el backend, Angular en el frontend y MongoDB.\n- El resto con Python (Flask), PHP y JavaScript con plantillas Handlebars.\n- Participé en el desarrollo de Apperian EASE para el cliente Apperian (ver proyectos)."
               }
             ]
           }
